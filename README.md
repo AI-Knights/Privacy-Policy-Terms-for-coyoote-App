@@ -1,147 +1,309 @@
-# Privacy Policy & Terms and Conditions for Coyoote
+# Coyoote – Terms of Service & Privacy Policy
 
-Last updated: [Date]
-
-Welcome to **Coyoote**, an AI-powered math learning platform.  
-By using this application, you agree to the policies and terms described below.
+**Last Updated: February 15, 2026**
 
 ---
 
-## 🔐 Privacy Policy
+## 📜 Coyoote Terms of Service
+
+PLEASE READ THESE TERMS OF SERVICE CAREFULLY. THESE TERMS CONSTITUTE A LEGALLY BINDING AGREEMENT BETWEEN YOU AND COYOOTE AND GOVERN YOUR ACCESS TO AND USE OF THE COYOOTE APPLICATION, WEBSITE, AND RELATED SERVICES (COLLECTIVELY, THE “SERVICE”). BY ACCESSING OR USING THE SERVICE, YOU ACKNOWLEDGE THAT YOU HAVE READ, UNDERSTOOD, AND AGREED TO BE BOUND BY THESE TERMS. IF YOU DO NOT AGREE TO THESE TERMS, YOU MAY NOT ACCESS OR USE THE SERVICE.
+
+---
+
+### 1. Definitions
+
+* **“Coyoote,” “we,” “us,” or “our”** refers to the operator of the Service.
+* **“User,” “you,” or “your”** refers to any individual accessing or using the Service.
+* **“Content”** means all text, data, information, explanations, responses, and materials submitted or transmitted through the Service.
+
+---
+
+### 2. Eligibility and Acceptance
+
+The Service is intended for users aged **13 years or older**.
+Users under 18 must obtain parental or legal guardian consent.
+
+You may not use the Service where prohibited by applicable law.
+
+---
+
+### 3. Scope of the Service
+
+Coyoote provides an **educational platform for collaborative, peer-based mathematical learning**.
+
+The Service:
+
+* Is provided for educational and informational purposes only.
+* Does not provide tutoring certification, grading, accreditation, or formal education services.
+* Is currently offered **free of charge** without paid subscriptions or premium services.
+
+---
+
+### 4. User Accounts
+
+Certain features require account creation.
+
+You agree to:
+
+* Provide accurate and updated information.
+* Maintain confidentiality of login credentials.
+* Notify Coyoote immediately if unauthorized access occurs.
+
+Coyoote may suspend or terminate accounts if Terms are violated.
+
+---
+
+### 5. Acceptable Use
+
+You agree NOT to:
+
+* Violate laws or regulations.
+* Harass or threaten others.
+* Facilitiate cheating or plagiarism.
+* Attempt unauthorized access.
+* Disrupt service performance.
+* Upload malware or harmful code.
+
+---
+
+### 6. User Content
+
+You retain ownership of submitted Content.
+
+By submitting Content, you grant Coyoote a:
+
+* Non-exclusive
+* Worldwide
+* Royalty-free license
+
+to host, store, display, and transmit Content solely to operate and improve the Service.
+
+You confirm you have rights to submit such Content.
+
+---
+
+### 7. Intellectual Property Rights
+
+All intellectual property rights related to the Service belong to or are licensed to Coyoote.
+
+Users may not:
+
+* Copy
+* Modify
+* Distribute
+* Sell
+* Create derivative works
+
+without written permission.
+
+---
+
+### 8. Educational Disclaimer
+
+THE SERVICE IS PROVIDED AS A SUPPLEMENTAL EDUCATIONAL TOOL ONLY.
+
+Coyoote does not guarantee:
+
+* Academic performance
+* Educational outcomes
+* Accuracy of AI responses
+
+No tutoring or professional relationship is created.
+
+---
+
+### 9. Suspension and Termination
+
+Coyoote may suspend or terminate access at any time without notice for operational, legal, or policy reasons.
+
+All rights granted to users immediately cease upon termination.
+
+---
+
+### 10. Disclaimer of Warranties
+
+THE SERVICE IS PROVIDED “AS IS” AND “AS AVAILABLE.”
+
+Coyoote makes no warranties regarding:
+
+* Availability
+* Security
+* Error-free operation.
+
+---
+
+### 11. Limitation of Liability
+
+To the maximum extent permitted by law:
+
+Coyoote shall not be liable for:
+
+* Loss of data
+* Lost profits
+* Indirect or consequential damages.
+
+Total liability shall not exceed **$100 USD**.
+
+---
+
+### 12. Indemnification
+
+You agree to indemnify and hold Coyoote harmless against claims arising from:
+
+* Your use of the Service
+* Your Content
+* Violations of these Terms.
+
+---
+
+### 13. Modifications
+
+Coyoote may update these Terms at any time.
+
+Continued use of the Service indicates acceptance of updated Terms.
+
+---
+
+### 14. Governing Law
+
+These Terms are governed by the laws of the **United States** and the state where Coyoote primarily operates.
+
+---
+
+### 15. Contact
+
+Questions regarding the Service may be submitted through the **in-app support feature**, which routes communications directly to Coyoote administrators.
+
+---
+
+## 🔐 Coyoote Privacy Policy
+
+Coyoote respects your privacy and is committed to protecting personal information.
+
+By using the Service, you agree to this Privacy Policy.
+
+---
 
 ### 1. Information We Collect
-We may collect the following information:
-- Name, email, profile photo
-- User role (Student / Teacher)
-- Class participation data
-- Math activity, scores, and leaderboard data
-- AI chat messages (math-related only)
-- App usage data for improvement and analytics
+
+#### a. Information You Provide
+
+* Username
+* Email address
+* Profile information
+* Questions, answers, messages, and educational content.
+
+#### b. Automatically Collected Information
+
+* Usage data
+* Device type
+* IP address
+* Pages viewed
+* Time spent using the Service
+* Analytics information.
+
+Cookies and similar technologies may be used to improve performance and analyze trends.
+
+#### c. Third-Party Information
+
+Information from trusted providers such as:
+
+* Analytics services
+* Hosting providers.
 
 ---
 
-### 2. How We Use Your Information
-Your information is used to:
-- Provide math learning features
-- Enable class creation and joining
-- Generate leaderboards and top performer lists
-- Improve AI-based math assistance
-- Ensure safety, moderation, and policy compliance
+### 2. How We Use Information
+
+We use information to:
+
+* Provide and improve the Service.
+* Enable collaboration and content sharing.
+* Respond to support requests.
+* Send important updates.
+* Improve security and performance.
+* Comply with legal obligations.
 
 ---
 
-### 3. AI Messaging & Monitoring
-Coyoote uses AI to help users solve **math-related problems only**.
+### 3. Sharing Information
 
-⚠️ Messages may be automatically monitored to prevent misuse.
+We do NOT sell personal data.
 
-❌ **18+ content, sexual, or inappropriate messages are strictly prohibited.**
+Information may be shared with:
+
+* Service providers assisting operations.
+* Legal authorities where required by law.
 
 ---
 
-### 4. Content Restrictions (Very Important)
-Users are NOT allowed to post, share, or message any of the following:
+### 4. User Content
 
-❌ 18+ / adult content  
-❌ Sexual, pornographic, or explicit material  
-❌ Harassment, hate speech, or abusive language  
-❌ Illegal or harmful content  
-❌ Content unrelated to math learning  
+Users retain ownership of submitted content.
 
-Violation may result in content removal, suspension, or permanent account ban.
+You grant Coyoote permission to host and display content only to operate and improve the Service.
+
+Users are responsible for ensuring submitted content complies with applicable laws.
 
 ---
 
 ### 5. Children’s Privacy
-Coyoote is an educational app.  
-We do not knowingly collect personal information from children without required parental consent, as per applicable laws.
+
+The Service is intended for users **13 years and older**.
+
+Users under 18 require parental consent.
+
+We do not knowingly collect personal information from children under 13.
 
 ---
 
 ### 6. Data Security
-We use reasonable security measures to protect user data.  
-However, no digital system is completely secure.
+
+Reasonable technical and organizational safeguards are used.
+
+However, absolute security cannot be guaranteed.
 
 ---
 
-### 7. Third-Party Services
-We may use trusted third-party services (analytics, AI services) that follow their own privacy policies.
+### 7. Your Rights
+
+Depending on your location, you may have rights to:
+
+* Access personal information.
+* Correct inaccurate information.
+* Request deletion.
+* Restrict processing.
+* Withdraw consent.
+
+Requests may be submitted through the in-app support feature.
 
 ---
 
-### 8. Policy Updates
-This Privacy Policy may be updated from time to time.  
-Changes will be reflected on this page.
+### 8. Data Retention
+
+Information is retained only as long as necessary to:
+
+* Provide services,
+* Meet legal obligations,
+* Resolve disputes,
+* Enforce agreements.
 
 ---
 
-## 📜 Terms and Conditions
+### 9. Policy Changes
 
-### 9. Acceptance of Terms
-By using Coyoote, you agree to follow these Terms and Conditions.  
-If you do not agree, please stop using the app.
+Policies may be updated at any time.
 
----
+Updated versions will include a new “Last Updated” date.
 
-### 10. User Accounts
-- Users must provide accurate information
-- You are responsible for keeping your account secure
-- Impersonation is strictly prohibited
+Continued use indicates acceptance.
 
 ---
 
-### 11. Allowed Use
-Coyoote is strictly for **educational and math learning purposes only**.
+### 10. Contact Us
+
+Questions regarding privacy or data practices can be submitted through the **in-app support feature**, which routes messages directly to Coyoote administrators.
 
 ---
 
-### 12. Prohibited Behavior
-Users must NOT:
-- Post 18+ or adult content
-- Share sexual or explicit material
-- Abuse AI messaging
-- Harass teachers or students
-- Cheat or manipulate leaderboard results
-- Spam or mislead others
-
-Any violation can lead to immediate action without prior notice.
-
----
-
-### 13. Class & Community Rules
-- Teachers may create classes
-- Students may join classes via permission or code
-- Respect all community members
-- Misuse of class or social features is not allowed
-
----
-
-### 14. AI Disclaimer
-AI-generated responses are provided to assist learning only.  
-Coyoote does not guarantee 100% accuracy of AI answers.
-
----
-
-### 15. Intellectual Property
-All app content, branding, and design belong to **Coyoote**.  
-Unauthorized copying or redistribution is prohibited.
-
----
-
-### 16. Account Termination
-We reserve the right to suspend or permanently terminate accounts that violate these policies.
-
----
-
-### 17. Limitation of Liability
-Coyoote is not responsible for:
-- Academic performance
-- Data loss due to misuse
-- Incorrect interpretation of AI responses
-
----
-
-### 18. Contact Information
-If you have any questions about this policy, contact us at:
-
-📧 Email: support@coyoote.app
+BY USING THE SERVICE, YOU ACKNOWLEDGE THAT YOU HAVE READ, UNDERSTOOD, AND AGREED TO THESE TERMS AND PRIVACY PRACTICES.
